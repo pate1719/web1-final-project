@@ -13,6 +13,7 @@
 <!-- Header including the 3 star logo, site navigation and a search form -->
 <header class="site-header">
     <!-- 3 star logo -->
+<div>
     <div class="logo-wrapper">
         <img id="three-star-logo" src="images/logo.png" alt="Three Star Media Logo" class="site-logo">
     </div>
@@ -37,6 +38,14 @@
             </li>
         </ul>
     </nav>
+
+    <!-- search bar -->
+    <form class="search-form" action="search" method="get">
+        <input type="search" name="q" placeholder="Search" aria-label="Three Star Search">
+        <button type="submit">
+            <span class="search-icon">&#128269</span>
+        </button>
+    </form>
 
 </header>
 
